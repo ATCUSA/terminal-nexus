@@ -1,0 +1,220 @@
+# ============================================================================
+# ZSH Configuration - Git Ignore Rules
+# ============================================================================
+
+# ------------------------------------------------------------------------------
+# Local/Private Configuration
+# ------------------------------------------------------------------------------
+# Machine-specific settings that shouldn't be shared
+99-local.zsh
+local.zsh
+*.local.zsh
+private.zsh
+*.private.zsh
+
+# ------------------------------------------------------------------------------
+# Sensitive Data
+# ------------------------------------------------------------------------------
+# API keys, tokens, passwords
+.env
+.env.*
+*.secret
+secrets/
+credentials/
+*.key
+*.pem
+*.crt
+
+# ------------------------------------------------------------------------------
+# Cache and Temporary Files
+# ------------------------------------------------------------------------------
+# ZSH cache files
+*.zwc
+*.zwc.old
+.zcompdump*
+.zsh_history
+.zsh_sessions/
+zcompdump*
+
+# General cache
+.cache/
+cache/
+*.cache
+
+# ------------------------------------------------------------------------------
+# Backup Files
+# ------------------------------------------------------------------------------
+*.backup
+*.bak
+*.old
+*.orig
+*~
+.*.swp
+.*.swo
+.*.swn
+
+# ------------------------------------------------------------------------------
+# OS-Specific Files
+# ------------------------------------------------------------------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Linux
+.directory
+.Trash-*
+.nfs*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# ------------------------------------------------------------------------------
+# Editor Files
+# ------------------------------------------------------------------------------
+# VSCode
+.vscode/
+*.code-workspace
+.history/
+
+# Vim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
+Session.vim
+Sessionx.vim
+.netrwhist
+tags
+[._]*.un~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+.org-id-locations
+*_archive
+*_flymake.*
+/eshell/history
+/eshell/lastdir
+/elpa/
+*.rel
+/auto/
+.cask/
+dist/
+flycheck_*.el
+/server/
+.projectile
+.dir-locals.el
+/network-security.data
+
+# JetBrains IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+.idea_modules/
+atlassian-ide-plugin.xml
+com_crashlytics_export_strings.xml
+crashlytics.properties
+crashlytics-build.properties
+fabric.properties
+
+# ------------------------------------------------------------------------------
+# Logs and Debugging
+# ------------------------------------------------------------------------------
+*.log
+*.log.*
+logs/
+debug/
+*.debug
+*.pid
+*.seed
+*.pid.lock
+
+# ------------------------------------------------------------------------------
+# Package Manager Files
+# ------------------------------------------------------------------------------
+node_modules/
+.npm
+.yarn-integrity
+.yarn-cache/
+vendor/
+.bundle/
+
+# ------------------------------------------------------------------------------
+# Generated Files
+# ------------------------------------------------------------------------------
+*.generated
+generated/
+build/
+dist/
+tmp/
+temp/
+out/
+
+# ------------------------------------------------------------------------------
+# Custom Theme Backups
+# ------------------------------------------------------------------------------
+# Keep theme originals safe
+themes/*.backup.json
+themes/*.original.json
+
+# ------------------------------------------------------------------------------
+# Test Files
+# ------------------------------------------------------------------------------
+test.zsh
+*.test.zsh
+testing/
+tests/
+
+# ------------------------------------------------------------------------------
+# Documentation Build Files
+# ------------------------------------------------------------------------------
+docs/_build/
+docs/.doctrees/
+*.pdf
+
+# ------------------------------------------------------------------------------
+# Project Specific
+# ------------------------------------------------------------------------------
+# Add any project-specific ignores here
+
+# ------------------------------------------------------------------------------
+# Whitelist (Don't Ignore These)
+# ------------------------------------------------------------------------------
+# Force include example files
+!example.local.zsh
+!.gitignore
+!.gitkeep
+!README.md
+!LICENSE
+!CHANGELOG.md
